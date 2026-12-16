@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shengmo"
-version = "1.0.0"
+version = "1.1.0"
 description = "AI skill for end-to-end Chinese standard writing: evidence-backed drafting (GB/T 1.1), mechanical audit, and md2std Markdown to DOCX generation."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -28,14 +28,16 @@ render = [
 ]
 
 [project.scripts]
+shengmo = "shengmo_cli:main"
 md2std = "md2std.cli:main"
 md2std-audit = "md2std_standard_auditor.cli:main"
 
 [tool.setuptools]
-package-dir = { "" = "tools" }
+package-dir = { "" = "skills/shengmo/tools" }
+py-modules = ["shengmo_cli"]
 
 [tool.setuptools.packages.find]
-where = ["tools"]
+where = ["skills/shengmo/tools"]
 include = ["md2std*", "md2std_standard_auditor*"]
 
 [tool.setuptools.package-data]

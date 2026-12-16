@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shengmo",
+  "description": "绳墨：AI 编写中文标准的单一完整技能",
+  "owner": {
+    "name": "loydgik001"
+  },
+  "plugins": [
+    {
+      "name": "shengmo",
+      "description": "证据检索、GB/T 1.1 起草、机械审校与 AI 清单审查、Markdown 转标准版式 DOCX，一条龙完成",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/shengmo"],
+      "category": "development"
+    }
+  ]
+}
