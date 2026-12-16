@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tmp
+*.temp
+~$*
+*.docx
+!tools/md2std/templates/*.docx
+*.pdf

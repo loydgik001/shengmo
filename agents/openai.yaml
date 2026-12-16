@@ -1,0 +1,4 @@
+interface:
+  display_name: "绳墨 Shengmo"
+  short_description: "Draft, audit, and generate Chinese standards end to end"
+  default_prompt: "Draft a Chinese standard from my topic: collect intent, search and read real evidence, write md2std Markdown per GB/T 1.1, run mechanical audit and AI checklist review, revise, and convert to DOCX."
